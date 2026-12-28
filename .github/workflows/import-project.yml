@@ -18,6 +18,7 @@ jobs:
           mkdir .import-tmp
           unzip -q project.zip -d .import-tmp
           cp -R .import-tmp/. .
+          rm -f .github/workflows/update-and-deploy.yml
           rm -rf .import-tmp project.zip
           rm -f .github/workflows/import-project.yml
           git config user.name "github-actions[bot]"
