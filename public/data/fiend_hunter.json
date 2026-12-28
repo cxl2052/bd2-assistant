@@ -1,0 +1,1423 @@
+{
+  "contentId": 740834,
+  "title": "本期魔兽（光）",
+  "bossElement": "光",
+  "weaknessElement": "暗",
+  "bossDamageType": "魔法",
+  "lowBarDamage": "6e",
+  "despairDamage": "72.7e",
+  "intro": "斐杰也是下一位天帝？！双皮互叠倍率要飞到天上了！\n\n毋庸置疑的斐杰定制魔兽，你斐杰伤害都要上天了，下期光魔兽不知道会被针对成什么样，毕竟不是亲女儿黑皮，不会有太多的环境的。\n本期魔兽是魔法伤害，全员需要穿魔抗装~\n本期魔兽拿到低保需要打6e伤害，拿到绝望称号要打72.7e伤害\n（轴持续更新中~）\n怎么用代码？进入魔兽界面→点击战术设置按钮→复制代码",
+  "rotations": [
+    {
+      "id": "fh_740834_17",
+      "category": "标准轴",
+      "title": "攻略组CprilKat的 斐杰标准轴（324e）",
+      "estimatedDamage": "324e",
+      "battleCode": "FHENMFB2VJ",
+      "configText": "攻略组CprilKat的\n斐杰标准轴（324e）\n这次魔兽的标准轴，但是斐杰双皮都开了3火，成本略高，如果不想开火的看下面的无火标准轴\n队伍代码：\nFHENMFB2VJ\n（复制不了请手动输入）\n无火标准轴（240e）：\nFHMD4KHFTU\n配置：\n斐杰：3909/405.6%（67C），绑叛夜\n帕莱特：3681/356.16%（66C），绑惊悚之梦。\n输出：斐杰圣诞+1，叛夜+4，帕莱特双+5\n辅助：全满\n1队：\n2队:",
+      "members": [],
+      "battleFlows": [
+        {
+          "tempId": "920",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "",
+          "roundCount": 2,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            },
+            {
+              "roundIndex": 2,
+              "turnLabel": "T3",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            }
+          ],
+          "requiredCostumes": []
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_945/h_840/497891/2026/11/18/09199127mxsefkhf.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_941/h_829/497891/2026/11/18/15331889mxseftye.png"
+      ]
+    },
+    {
+      "id": "fh_740834_19",
+      "category": "标准轴",
+      "title": "啃土大魔王的 双+0斐杰爆发轴（258e+）",
+      "estimatedDamage": "258e+",
+      "battleCode": "FHB7W6CC2V",
+      "configText": "啃土大魔王的\n双+0斐杰爆发轴（258e+）\n我的天哪斐杰大人，双皮+0打258e，\n双皮+5能打350e！\n这就是新时代数值吗？\n本轴打的挑战难度\n队伍代码：\nFHB7W6CC2V\n（复制不了请手动输入）\n配置：\n斐杰双皮+0有专，64c，绑原皮，双皮3火\n辅助基本全满，好感度全满\n斐杰（绑原皮）\n1队：\n2队：",
+      "members": [],
+      "battleFlows": [
+        {
+          "tempId": "910",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            }
+          ],
+          "requiredCostumes": []
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_522/h_615/497891/2026/11/17/89844621mxrftbf4.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_615/h_503/497891/2026/11/17/79783762mxrftqbm.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_611/h_503/497891/2026/11/17/03036858mxrfu1ox.png"
+      ]
+    },
+    {
+      "id": "fh_740834_21",
+      "category": "标准轴",
+      "title": "啃土大魔王的 神UT单c高配轴（115e）",
+      "estimatedDamage": "115e",
+      "battleCode": "FHYMDNKP6R",
+      "configText": "啃土大魔王的\n神UT单c高配轴（115e）\n适合\n集中资源培养了神UT的玩家\n，但是如果有+0的斐杰双皮，有对应的魔法装备，还是推荐正常玩斐杰。\n队伍代码：FHYMDNKP6R\n配置：\n神UT66c，双皮+5，点出爆发\n辅助基本全满，好感度全满",
+      "members": [
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "伊柯利普斯",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "芮彼泰雅",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "西利亚",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "厄尔比斯",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "940",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                {
+                  "pos": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                {
+                  "pos": 4,
+                  "characterName": "伊柯利普斯",
+                  "costumeName": "梦中的新娘",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/679187.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 5,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 6,
+                  "characterName": "西利亚",
+                  "costumeName": "化妆舞会兔女郎",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/558858.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                null,
+                null,
+                null,
+                {
+                  "pos": 10,
+                  "characterName": "厄尔比斯",
+                  "costumeName": "救赎之手",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "厄尔比斯",
+                  "costumeName": "救赎之手",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 4,
+                  "characterName": "西利亚",
+                  "costumeName": "化妆舞会兔女郎",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/558858.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "伊柯利普斯",
+                  "costumeName": "梦中的新娘",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/679187.png",
+                  "actionType": "skills",
+                  "sp": 4
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "B级偶像"
+              ]
+            },
+            {
+              "characterName": "伊柯利普斯",
+              "costumes": [
+                "梦中的新娘"
+              ]
+            },
+            {
+              "characterName": "芮彼泰雅",
+              "costumes": [
+                "纯白祝福"
+              ]
+            },
+            {
+              "characterName": "西利亚",
+              "costumes": [
+                "化妆舞会兔女郎"
+              ]
+            },
+            {
+              "characterName": "厄尔比斯",
+              "costumes": [
+                "救赎之手"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_522/h_623/497891/2026/11/21/59287363mxx1cluh.png"
+      ]
+    },
+    {
+      "id": "fh_740834_26",
+      "category": "低保轴和萌新轴",
+      "title": "攻略组元太的 斐杰双+0无火低保轴（122e）",
+      "estimatedDamage": "122e",
+      "battleCode": "FH6J5PB4RT",
+      "configText": "攻略组元太的\n斐杰双+0无火低保轴（122e）\n最终优化版的低保轴，更少的资源消耗，更多的伤害！\n本轴打的\n挑战\n难度\n队伍代码：\nFH6J5PB4RT\n（复制不了手动输入）\n3队无火轴代码：\nFH4EBNMKDB\n（复制不了手动输入）\n配置：\n斐杰双皮+0无专，潜能基本点满，无火\n斐杰圣诞皮刚需范围潜能\n克蕾西亚天守尽量爆发潜力点满，每期都要用\n常用辅助的爆发潜力也是尽量点满\n帕莱特原皮刚需点范围",
+      "members": [
+        {
+          "characterName": "克蕾西亚",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "942",
+          "spSetting": {
+            "total": 15,
+            "roundAdd": 4
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            }
+          ],
+          "requiredCostumes": []
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_622/h_506/497891/2026/11/21/73161897mxx71v9m.png"
+      ]
+    },
+    {
+      "id": "fh_740834_28",
+      "category": "低保轴和萌新轴",
+      "title": "出头鸟丶的 萌新低保轴（75.58e）",
+      "estimatedDamage": "75.58e",
+      "battleCode": "FH6MHLPLGT",
+      "configText": "出头鸟丶的\n萌新低保轴（75.58e）\n用到的辅助都是低破，只有b偶和黎维塔满破，比较适合周年庆入坑的萌新\n队伍代码：FH6MHLPLGT(复制无效可手打输入)\n萌新群：227041422\n配置：\n需要的详细配置请在下方折叠模块处查看~\n阵容角色的关键潜能\n需要的爆发：",
+      "members": [
+        {
+          "characterName": "尤里",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "米卡埃拉",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "黎维塔",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "956",
+          "spSetting": {
+            "total": 15,
+            "roundAdd": 0
+          },
+          "remark": "本层凹分主c是神UT，面板是1933/578%，图上练度是+2满潜能，另外俩能秒小怪就行，不要带血量装！！！\n有小神官可以替换米卡",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                {
+                  "pos": 2,
+                  "characterName": "尤里",
+                  "costumeName": "白雷",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/256114.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 3,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                {
+                  "pos": 5,
+                  "characterName": "神圣悠丝缇亚",
+                  "costumeName": "找回的命运",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                  "actionType": "skills",
+                  "sp": 5
+                },
+                {
+                  "pos": 6,
+                  "characterName": "米卡埃拉",
+                  "costumeName": "神圣者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/27/542354.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 7,
+                  "characterName": "黎维塔",
+                  "costumeName": "暗黑圣女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "黎维塔",
+                  "costumeName": "暗黑圣女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "神圣悠丝缇亚",
+                  "costumeName": "找回的命运",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                  "actionType": "skills",
+                  "sp": 5
+                },
+                {
+                  "order": 4,
+                  "characterName": "米卡埃拉",
+                  "costumeName": "神圣者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/27/542354.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "尤里",
+                  "costumeName": "白雷",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/256114.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "尤里",
+              "costumes": [
+                "白雷"
+              ]
+            },
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "B级偶像"
+              ]
+            },
+            {
+              "characterName": "神圣悠丝缇亚",
+              "costumes": [
+                "找回的命运"
+              ]
+            },
+            {
+              "characterName": "米卡埃拉",
+              "costumes": [
+                "神圣者"
+              ]
+            },
+            {
+              "characterName": "黎维塔",
+              "costumes": [
+                "暗黑圣女"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_1837/h_732/497891/2026/11/25/31621623my2o2vgs.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_1827/h_862/497891/2026/11/25/30967434my2o58px.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_1747/h_839/497891/2026/11/25/94608394my2o8urd.png"
+      ]
+    },
+    {
+      "id": "fh_740834_30",
+      "category": "低保轴和萌新轴",
+      "title": "攻略组元太的的 斐杰双+0爆发低保轴（95e）",
+      "estimatedDamage": "95e",
+      "battleCode": "FHW628NU5J",
+      "configText": "攻略组元太的的\n斐杰双+0爆发低保轴（95e）\n垫了两队，不过2队只打了一回合，用到的角色都是常用角色，应该都有。斐杰双皮开了2级爆发，可以不开爆发，只会少伤害\n本轴打的\n挑战\n难度\n队伍代码：\nFHW628NU5J\n（复制不了的话请手动输入）\n配置：\n斐杰双皮+0无专，都开了2级爆发（可以不开）\n斐杰圣诞皮刚需范围潜能\n克蕾西亚天守尽量爆发潜力点满，每期都要用\n常用辅助的爆发潜力也是尽量点满\n帕莱特原皮刚需点范围\n1队，只有芮彼要防装\n2队不需要装备\n3队：",
+      "members": [
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "伊柯利普斯",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "雷南特",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "君特",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "克莱",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "芮彼泰雅",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "克蕾西亚",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "906",
+          "spSetting": {
+            "total": 15,
+            "roundAdd": 4
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                {
+                  "pos": 0,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 1,
+                  "characterName": "伊柯利普斯",
+                  "costumeName": "梦中的新娘",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/679187.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 2,
+                  "characterName": "雷南特",
+                  "costumeName": "战斗医生",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/43637/2025/2/17/801607.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 3,
+                  "characterName": "君特",
+                  "costumeName": "卢戈猎人",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/43637/2025/2/17/846882.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 4,
+                  "characterName": "克莱",
+                  "costumeName": "解放掠夺者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/543569.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "克莱",
+                  "costumeName": "解放掠夺者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/543569.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 3,
+                  "characterName": "雷南特",
+                  "costumeName": "战斗医生",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/43637/2025/2/17/801607.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "君特",
+                  "costumeName": "卢戈猎人",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/43637/2025/2/17/846882.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "伊柯利普斯",
+                  "costumeName": "梦中的新娘",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/679187.png",
+                  "actionType": "skills",
+                  "sp": 4
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "B级偶像"
+              ]
+            },
+            {
+              "characterName": "伊柯利普斯",
+              "costumes": [
+                "梦中的新娘"
+              ]
+            },
+            {
+              "characterName": "雷南特",
+              "costumes": [
+                "战斗医生"
+              ]
+            },
+            {
+              "characterName": "君特",
+              "costumes": [
+                "卢戈猎人"
+              ]
+            },
+            {
+              "characterName": "克莱",
+              "costumes": [
+                "解放掠夺者"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_623/h_412/497891/2026/11/17/60251158mxr9nh56.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_622/h_506/497891/2026/11/17/47578783mxr9ny8m.png"
+      ]
+    },
+    {
+      "id": "fh_740834_33",
+      "category": "低保轴和萌新轴",
+      "title": "夜雨星寞的 低配斐杰垫队自动轴（打过绝望）",
+      "estimatedDamage": "",
+      "battleCode": "FHZAAZPM98",
+      "configText": "夜雨星寞的\n低配斐杰垫队自动轴（打过绝望）\n此轴斐杰没有开火，只有辅助开火，适合火不够的宝子，而且是自动轴，伤害会比标准轴要低\n本轴打的\nvery hard\n难度\n队伍代码：\nFHZAAZPM98\n（复制不了就手动输入）\n配置：\n常规辅助基本拉满，并且点爆发\n斐杰圣诞皮+0，原皮+2，无爆发无专武",
+      "members": [
+        {
+          "characterName": "克蕾西亚",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "泰瑞丝",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "露比雅",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "奥利维尔",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "拉德尔",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "903",
+          "spSetting": {
+            "total": 9,
+            "roundAdd": 0
+          },
+          "remark": "这套阵容拉德尔和UT妈需要开先发制人！上图的技能释放是自身防守回合的技能释放，这套阵容UT妈和拉德尔非常硬，开局很难同时打掉他们俩，而且由于舍弃了光盾，开局先发制人的消耗sp很少，第二回合咱们能开出更多的爆发技能，露比雅这里是摇摆位，可以上莎拉，精灵弓，摩托妹等3~4sp的强力输出角色来替换！\n\n装备配置上，UT妈堆90魔抗，100暴击，露比雅单抗90+100暴击，男主16500血，50物抗，90魔抗，泰瑞丝和克蕾西亚90双抗。",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                {
+                  "pos": 0,
+                  "characterName": "克蕾西亚",
+                  "costumeName": "纠察队",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/699994.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 1,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "海边天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                null,
+                {
+                  "pos": 3,
+                  "characterName": "露比雅",
+                  "costumeName": "大海女帝",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/735263.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                {
+                  "pos": 10,
+                  "characterName": "拉德尔",
+                  "costumeName": "暗黑骑士",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/164429.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "海边天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "露比雅",
+                  "costumeName": "大海女帝",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/735263.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 3,
+                  "characterName": "克蕾西亚",
+                  "costumeName": "纠察队",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/699994.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 4,
+                  "characterName": "拉德尔",
+                  "costumeName": "暗黑骑士",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/164429.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "克蕾西亚",
+              "costumes": [
+                "纠察队"
+              ]
+            },
+            {
+              "characterName": "泰瑞丝",
+              "costumes": [
+                "海边天使"
+              ]
+            },
+            {
+              "characterName": "露比雅",
+              "costumes": [
+                "大海女帝"
+              ]
+            },
+            {
+              "characterName": "奥利维尔",
+              "costumes": [
+                "堕落之翼"
+              ]
+            },
+            {
+              "characterName": "拉德尔",
+              "costumes": [
+                "暗黑骑士"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_526/h_633/497891/2026/11/17/14889631mxr7iwkj.png"
+      ]
+    },
+    {
+      "id": "fh_740834_39",
+      "category": "三队卷分轴",
+      "title": "accleracter的 高配卷分3队轴（437e+）",
+      "estimatedDamage": "437e+",
+      "battleCode": "FHLBCVPNRJ",
+      "configText": "accleracter的\n高配卷分3队轴（437e+）\n优化版的3队轴，使用到了神UT和小公主。\n跟下面轴相比用到的爆发更多，非卷分玩家慎抄！\n队伍代码：\nFHLBCVPNRJ\n（复制不了就手动输入）\n配置：\n全员满配，斐杰68c，绑原皮\n全员穿魔抗装备！\n由于是卷分轴，3队都要穿满装备\n1队：\n2队：\n3队：",
+      "members": [
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "924",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "垃圾装备能打11e，堪堪低保\n男主可以就放铁面具，有sp再放其他。",
+          "roundCount": 2,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            },
+            {
+              "roundIndex": 2,
+              "turnLabel": "T3",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            }
+          ],
+          "requiredCostumes": []
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_596/h_487/497891/2026/11/18/93854793mxsv08ki.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_594/h_488/497891/2026/11/18/72481963mxsv0vrn.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_596/h_492/497891/2026/11/18/01216246mxsv1b7l.png"
+      ]
+    },
+    {
+      "id": "fh_740834_41",
+      "category": "三队卷分轴",
+      "title": "accleracter的 高配3队轴（408e+）",
+      "estimatedDamage": "408e+",
+      "battleCode": "FH3VZ3A5B8",
+      "configText": "accleracter的\n高配3队轴（408e+）\n此轴是14保1斐杰，跟那次狐狸一样，都是吃资源的超级大c！\n队伍代码：\nFH3VZ3A5B8\n（复制不了就手动输入）\n配置：\n全员满配，斐杰68c，绑原皮\n全员穿魔抗装备！",
+      "members": [],
+      "battleFlows": [
+        {
+          "tempId": "919",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "不调站位懒人轴，没有兔弓和兔西的推荐，然后二队可以正常接罗安莱维亚二队",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            }
+          ],
+          "requiredCostumes": []
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_505/h_607/497891/2026/11/18/33069488mxsdztd4.png"
+      ]
+    },
+    {
+      "id": "fh_740834_43",
+      "category": "三队卷分轴",
+      "title": "Mystery1739的 爆发三队轴（378e+）",
+      "estimatedDamage": "378e+",
+      "battleCode": "FHXU4BUFEQ",
+      "configText": "Mystery1739的\n爆发三队轴（378e+）\n此轴使用了能用到的所有爆发，\n非老登慎抄！\n没有这么多火的建议等后面更新的三队轴\n队伍代码：\nFHXU4BUFEQ\n（复制不了就手动输入）\n配置：\n斐杰圣诞+4，原皮+5，有两个大潜能没点，69c绑原皮\n辅助全满，好感度全满\n斐杰：\n帕莱特：",
+      "members": [
+        {
+          "characterName": "雪泉",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "卢班希亚",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "米卡埃拉",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "莱维亚",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "内布利斯",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "洛琪希",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "诽谤假面",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "崇拜假面",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "911",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                {
+                  "pos": 0,
+                  "characterName": "雪泉",
+                  "costumeName": "雪花之舞",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/312287.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 1,
+                  "characterName": "卢班希亚",
+                  "costumeName": "印鉴掠夺者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/525525.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 2,
+                  "characterName": "米卡埃拉",
+                  "costumeName": "签名女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/33175.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 3,
+                  "characterName": "莱维亚",
+                  "costumeName": "猜忌之夜",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/573283.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 4,
+                  "characterName": "内布利斯",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/952472.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 5,
+                  "characterName": "洛琪希",
+                  "costumeName": "泄露的欲望",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/549646.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 6,
+                  "characterName": "神圣悠丝缇亚",
+                  "costumeName": "找回的命运",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                  "actionType": "skills",
+                  "sp": 5
+                },
+                {
+                  "pos": 7,
+                  "characterName": "诽谤假面",
+                  "costumeName": "",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_187/h_186/50118/418260/2025/2/14/259357.png",
+                  "actionType": "skills",
+                  "sp": null
+                },
+                {
+                  "pos": 8,
+                  "characterName": "崇拜假面",
+                  "costumeName": "",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_188/h_185/50118/418260/2025/2/14/363591.png",
+                  "actionType": "skills",
+                  "sp": null
+                },
+                null,
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "雪泉",
+                  "costumeName": "雪花之舞",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/312287.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 2,
+                  "characterName": "卢班希亚",
+                  "costumeName": "印鉴掠夺者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/525525.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 3,
+                  "characterName": "米卡埃拉",
+                  "costumeName": "签名女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/33175.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 4,
+                  "characterName": "莱维亚",
+                  "costumeName": "猜忌之夜",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/573283.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 5,
+                  "characterName": "内布利斯",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/952472.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 6,
+                  "characterName": "洛琪希",
+                  "costumeName": "泄露的欲望",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/549646.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 7,
+                  "characterName": "神圣悠丝缇亚",
+                  "costumeName": "找回的命运",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                  "actionType": "skills",
+                  "sp": 5
+                },
+                {
+                  "order": 8,
+                  "characterName": "诽谤假面",
+                  "costumeName": "",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_187/h_186/50118/418260/2025/2/14/259357.png",
+                  "actionType": "skills",
+                  "sp": null
+                },
+                {
+                  "order": 9,
+                  "characterName": "崇拜假面",
+                  "costumeName": "",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_188/h_185/50118/418260/2025/2/14/363591.png",
+                  "actionType": "skills",
+                  "sp": null
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "雪泉",
+              "costumes": [
+                "雪花之舞"
+              ]
+            },
+            {
+              "characterName": "卢班希亚",
+              "costumes": [
+                "印鉴掠夺者"
+              ]
+            },
+            {
+              "characterName": "米卡埃拉",
+              "costumes": [
+                "签名女王"
+              ]
+            },
+            {
+              "characterName": "莱维亚",
+              "costumes": [
+                "猜忌之夜"
+              ]
+            },
+            {
+              "characterName": "内布利斯",
+              "costumes": [
+                "新进员工"
+              ]
+            },
+            {
+              "characterName": "洛琪希",
+              "costumes": [
+                "泄露的欲望"
+              ]
+            },
+            {
+              "characterName": "神圣悠丝缇亚",
+              "costumes": [
+                "找回的命运"
+              ]
+            },
+            {
+              "characterName": "诽谤假面",
+              "costumes": []
+            },
+            {
+              "characterName": "崇拜假面",
+              "costumes": []
+            }
+          ]
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_511/h_610/497891/2026/11/17/34782828mxrgtj84.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_521/h_613/497891/2026/11/17/87346808mxrgu7hi.png"
+      ]
+    }
+  ],
+  "extraCodes": [
+    {
+      "code": "FHHMPEFMZM",
+      "desc": "最后一回合没有开这俩皮的轴："
+    }
+  ],
+  "sourceUrl": "https://www.gamekee.com/zsca2/740834.html",
+  "dataDate": "2026-12-25"
+}
